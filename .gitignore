@@ -1,0 +1,14 @@
+/build*/
+/dist/
+/backups/
+/third_party/
+*.cfg
+*.cfg.tmp
+*.state
+*.exe
+*.dll
+*.pdb
+*.obj
+*.user
+/.vs/
+/docs/publication-check.md

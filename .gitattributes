@@ -1,0 +1,12 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.cc text eol=lf
+*.h text eol=lf
+*.in text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.rc text eol=crlf
+licenses/ASIO-SDK.txt whitespace=-trailing-space
+*.ico binary
+*.png binary

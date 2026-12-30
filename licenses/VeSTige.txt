@@ -1,0 +1,9 @@
+VeSTige VST interoperability interface
+Copyright (c) 2006 Javier Serrano Polo <jasp00/at/users.sourceforge.net>
+Original interface: GPL version 2 or (at your option) any later version.
+Reference: https://github.com/falkTX/Carla/blob/main/source/includes/vestige/vestige.h
+
+The minimal adapted VST2 declarations used in Mini VST Host are distributed
+under GPL-3.0-only; the full GPL version 3 text is in LICENSE and GPL-3.0.txt.
+Provided without warranty, including implied merchantability or fitness
+for a particular purpose. No Steinberg VST2 SDK is included.
