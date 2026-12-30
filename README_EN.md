@@ -6,7 +6,7 @@ A lightweight standalone VST host for Windows x64. It loads VST2 and VST3 plug-i
 
 <p><img width="300" alt="Mini VST Host dark theme" src="assets/screenshots/mini-vst-host-multi-dark.png" /> <img width="300" alt="Mini VST Host light theme" src="assets/screenshots/mini-vst-host-multi-light.png" /></p>
 
-The screenshots show the host with a test plug-in.
+Both themes show the same nine plug-ins in MULTI mode, with Audio-Bridge and MediaPlayer VST set to MIX. The dark theme is on the left and the light theme is on the right.
 
 ## Features
 

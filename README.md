@@ -6,7 +6,7 @@ Windows x64向けの軽量なスタンドアロンVSTホストです。VST2とVS
 
 <p><img width="300" alt="Mini VST Host dark theme" src="assets/screenshots/mini-vst-host-multi-dark.png" /> <img width="300" alt="Mini VST Host light theme" src="assets/screenshots/mini-vst-host-multi-light.png" /></p>
 
-画像はテスト用VSTを読み込んだ画面です。
+MULTIモードで9つのVSTを並べた例です。Audio-BridgeとMediaPlayer VSTはMIXに設定しています。左がダークテーマ、右がライトテーマです。
 
 ## 主な機能
 
